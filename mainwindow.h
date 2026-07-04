@@ -17,7 +17,15 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
+private slots:
+    void on_addButton_clicked();
+
+    void on_removeAllButton_clicked();
+
+    void on_RemoveButton_clicked();
+
 private:
     Ui::MainWindow *ui;
+    void updateCounter();
 };
 #endif // MAINWINDOW_H
