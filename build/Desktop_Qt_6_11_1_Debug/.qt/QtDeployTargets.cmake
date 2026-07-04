@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_Nauka1_FILE /home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/Nauka1)
+set(__QT_DEPLOY_TARGET_Nauka1_TYPE EXECUTABLE)

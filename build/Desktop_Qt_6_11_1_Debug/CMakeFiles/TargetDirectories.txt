@@ -1,0 +1,9 @@
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/Nauka1.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/list_install_components.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/local.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/strip.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/Nauka1_autogen_timestamp_deps.dir
+/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/Nauka1_autogen.dir
