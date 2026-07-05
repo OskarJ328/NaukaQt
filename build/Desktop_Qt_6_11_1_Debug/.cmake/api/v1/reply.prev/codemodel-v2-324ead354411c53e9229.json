@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-ff2e106e4d7908fe8005.json",
+					"jsonFile" : "directory-.-Debug-27e9cd3c13536083ac06.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "Nauka1::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Nauka1-Debug-ab9277824b5596554480.json",
+					"jsonFile" : "target-Nauka1-Debug-49cbcf98dce80cdaa9f8.json",
 					"name" : "Nauka1",
 					"projectIndex" : 0
 				},

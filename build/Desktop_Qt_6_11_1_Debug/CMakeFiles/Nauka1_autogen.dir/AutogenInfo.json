@@ -544,6 +544,18 @@
 			"MU",
 			"EWIEGA46WW/moc_mainwindow.cpp",
 			null
+		],
+		[
+			"/home/oskar_jamorski/Projects/naukaQt/Nauka1/task.h",
+			"MU",
+			"EWIEGA46WW/moc_task.cpp",
+			null
+		],
+		[
+			"/home/oskar_jamorski/Projects/naukaQt/Nauka1/taskManager.h",
+			"MU",
+			"EWIEGA46WW/moc_taskManager.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -608,6 +620,12 @@
 		[ "/home/oskar_jamorski/Projects/naukaQt/Nauka1/main.cpp", "MU", null ],
 		[
 			"/home/oskar_jamorski/Projects/naukaQt/Nauka1/mainwindow.cpp",
+			"MU",
+			null
+		],
+		[ "/home/oskar_jamorski/Projects/naukaQt/Nauka1/task.cpp", "MU", null ],
+		[
+			"/home/oskar_jamorski/Projects/naukaQt/Nauka1/taskManager.cpp",
 			"MU",
 			null
 		]

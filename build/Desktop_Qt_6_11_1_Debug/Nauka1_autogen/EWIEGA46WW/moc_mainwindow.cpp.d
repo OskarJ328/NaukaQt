@@ -1,5 +1,9 @@
 /home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/Nauka1_autogen/EWIEGA46WW/moc_mainwindow.cpp: /home/oskar_jamorski/Projects/naukaQt/Nauka1/mainwindow.h \
   /home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/Nauka1_autogen/moc_predefs.h \
+  /home/oskar_jamorski/Projects/naukaQt/Nauka1/task.h \
+  /home/oskar_jamorski/Projects/naukaQt/Nauka1/taskManager.h \
+  /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/QString \
+  /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/QVector \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
@@ -125,6 +129,7 @@
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qvariant.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
+  /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qvector.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
   /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \

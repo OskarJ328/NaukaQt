@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include "taskManager.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -18,7 +19,7 @@ public:
     ~MainWindow() override;
 
 private slots:
-    void on_addButton_clicked();
+
 
     void on_removeAllButton_clicked();
 
@@ -26,6 +27,10 @@ private slots:
 
 private:
     Ui::MainWindow *ui;
+    TaskManager taskManager;
+    void addTask();
     void updateCounter();
+    void refreshTaskList();
+    void refreshUI();
 };
 #endif // MAINWINDOW_H

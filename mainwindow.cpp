@@ -1,12 +1,14 @@
 #include "mainwindow.h"
 #include "./ui_mainwindow.h"
 
+
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
-    connect(ui->taskLineEdit, &QLineEdit::returnPressed, this, &MainWindow::on_addButton_clicked);
+    connect(ui->taskLineEdit, &QLineEdit::returnPressed, this, &MainWindow::addTask);
+    connect(ui->addButton, &QPushButton::pressed, this, &MainWindow::addTask);
 }
 
 MainWindow::~MainWindow()
@@ -14,40 +16,56 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-void MainWindow::on_addButton_clicked()
+void MainWindow::addTask()
 {
     QString task = ui->taskLineEdit->text();
-
 
     if (task.trimmed().isEmpty()){ //metoda trimmed zostala uzyta aby linia z samymi spacjami zostala uznana rowniez jako pusta linia
         return;
     }
-    ui->taskListWidget->addItem(task);
+
+    taskManager.addTask(task);
     ui->taskLineEdit->clear();
-    updateCounter();
+    refreshUI();
 }
 
 
 void MainWindow::on_removeAllButton_clicked()
 {
-    ui->taskListWidget->clear();
-    updateCounter();
+    taskManager.removeAll();
+    refreshUI();
 }
 
 
 void MainWindow::on_RemoveButton_clicked()
 {
-    QListWidgetItem *task = ui->taskListWidget->currentItem();
+    int idx = ui->taskListWidget->currentRow();
 
-    if (task != nullptr){
-        delete task;
+    if (idx != -1){
+        taskManager.removeTask((qsizetype)idx);
     }
-    updateCounter();
+    refreshUI();
 }
 
 void MainWindow::updateCounter(){
-    int tasks = ui->taskListWidget->count();
+    ui->counterLabel->setText(QString("tasks: %1").arg(taskManager.taskCount()));
+}
 
-    ui->counterLabel->setText(QString("tasks: %1").arg(tasks));
+void MainWindow::refreshTaskList(){
+    ui->taskListWidget->clear();
+    const QVector<Task>& tasks = taskManager.getTasks();
+
+    for (const Task& task : tasks){
+        ui->taskListWidget->addItem(task.title);
+    }
+    /*poniższa pętla robi to co powyższa, ale powyższa jest czytelniejsza i nowocześniejsza
+    for (qsizetype taskIdx = 0; taskIdx < newTaskList.size(); taskIdx++){
+        ui->taskListWidget->addItem(newTaskList[taskIdx].title);
+    }
+    */
+}
+void MainWindow::refreshUI(){
+    refreshTaskList();
+    updateCounter();
 }
 

@@ -73,6 +73,22 @@ build CMakeFiles/Nauka1.dir/mainwindow.cpp.o: CXX_COMPILER__Nauka1_unscanned_Deb
   OBJECT_DIR = CMakeFiles/Nauka1.dir
   OBJECT_FILE_DIR = CMakeFiles/Nauka1.dir
 
+build CMakeFiles/Nauka1.dir/task.cpp.o: CXX_COMPILER__Nauka1_unscanned_Debug /home/oskar_jamorski/Projects/naukaQt/Nauka1/task.cpp || cmake_object_order_depends_target_Nauka1
+  DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_QML_DEBUG -DQT_WIDGETS_LIB
+  DEP_FILE = CMakeFiles/Nauka1.dir/task.cpp.o.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always -fPIC
+  INCLUDES = -I/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/Nauka1_autogen/include -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtWidgets -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtGui
+  OBJECT_DIR = CMakeFiles/Nauka1.dir
+  OBJECT_FILE_DIR = CMakeFiles/Nauka1.dir
+
+build CMakeFiles/Nauka1.dir/taskManager.cpp.o: CXX_COMPILER__Nauka1_unscanned_Debug /home/oskar_jamorski/Projects/naukaQt/Nauka1/taskManager.cpp || cmake_object_order_depends_target_Nauka1
+  DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_QML_DEBUG -DQT_WIDGETS_LIB
+  DEP_FILE = CMakeFiles/Nauka1.dir/taskManager.cpp.o.d
+  FLAGS = -g -std=gnu++17 -fdiagnostics-color=always -fPIC
+  INCLUDES = -I/home/oskar_jamorski/Projects/naukaQt/Nauka1/build/Desktop_Qt_6_11_1_Debug/Nauka1_autogen/include -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtCore -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/mkspecs/linux-g++ -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtWidgets -isystem /home/oskar_jamorski/Qt/6.11.1/gcc_64/include/QtGui
+  OBJECT_DIR = CMakeFiles/Nauka1.dir
+  OBJECT_FILE_DIR = CMakeFiles/Nauka1.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target Nauka1
@@ -81,7 +97,7 @@ build CMakeFiles/Nauka1.dir/mainwindow.cpp.o: CXX_COMPILER__Nauka1_unscanned_Deb
 #############################################
 # Link the executable Nauka1
 
-build Nauka1: CXX_EXECUTABLE_LINKER__Nauka1_Debug CMakeFiles/Nauka1.dir/Nauka1_autogen/mocs_compilation.cpp.o CMakeFiles/Nauka1.dir/main.cpp.o CMakeFiles/Nauka1.dir/mainwindow.cpp.o | /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so.6.11.1 /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Gui.so.6.11.1 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Core.so.6.11.1 || Nauka1_autogen Nauka1_autogen_timestamp_deps
+build Nauka1: CXX_EXECUTABLE_LINKER__Nauka1_Debug CMakeFiles/Nauka1.dir/Nauka1_autogen/mocs_compilation.cpp.o CMakeFiles/Nauka1.dir/main.cpp.o CMakeFiles/Nauka1.dir/mainwindow.cpp.o CMakeFiles/Nauka1.dir/task.cpp.o CMakeFiles/Nauka1.dir/taskManager.cpp.o | /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so.6.11.1 /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Gui.so.6.11.1 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Core.so.6.11.1 || Nauka1_autogen Nauka1_autogen_timestamp_deps
   FLAGS = -g
   LINK_LIBRARIES = -Wl,-rpath,/home/oskar_jamorski/Qt/6.11.1/gcc_64/lib:  /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so.6.11.1  /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Gui.so.6.11.1  /usr/lib/x86_64-linux-gnu/libGLX.so  /usr/lib/x86_64-linux-gnu/libOpenGL.so  /home/oskar_jamorski/Qt/6.11.1/gcc_64/lib/libQt6Core.so.6.11.1  -Wl,-rpath-link,/home/oskar_jamorski/Qt/6.11.1/gcc_64/lib
   OBJECT_DIR = CMakeFiles/Nauka1.dir

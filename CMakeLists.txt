@@ -23,6 +23,10 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
     qt_add_executable(Nauka1
         MANUAL_FINALIZATION
         ${PROJECT_SOURCES}
+        task.h
+        task.cpp
+        taskManager.h
+        taskManager.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET Nauka1 APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
